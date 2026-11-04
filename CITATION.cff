@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this formalization library, cite the release DOI and the historical source edition identified in its theorem ledger."
+message: "If you use this formalization library, cite this release and the historical source edition identified in its theorem ledger."
 title: "Lean of the Mathematical Commons: Emmy Noether pilot"
 type: software
 version: 0.3.0
@@ -9,13 +9,6 @@ url: "https://github.com/KokunoYumeto/lean-mathematical-commons"
 authors:
   - name: "Lean of the Mathematical Commons contributors"
 license: Apache-2.0
-identifiers:
-  - type: doi
-    value: "10.5281/zenodo.22166457"
-    description: "Noether-pilot release DOI."
-  - type: doi
-    value: "10.5281/zenodo.21129945"
-    description: "Concept DOI for the living Lean sidecar series."
 keywords:
   - Lean 4
   - Mathlib

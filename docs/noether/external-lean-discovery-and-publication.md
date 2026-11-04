@@ -1,27 +1,17 @@
 # External Lean discovery and an Emmy Noether public front door
 
 Checked 2026-08-29. This note excludes repositories owned by
-`KokunoYumeto`, the retained 9,834-byte Zenodo seed archive, ordinary Mathlib
+`KokunoYumeto`, the earlier 9,834-byte sidecar archive, ordinary Mathlib
 forks, and projects that merely use “Noether” as a product name. The four files
 discussed below are separate, actual Internet-hosted Lean sources whose full
-contents were read and commit-pinned; they are not the four Lean entries in the
-Zenodo seed.
+contents were read and commit-pinned; they are not the four Lean entries in that
+sidecar archive.
 
-## Publication state and DOI lineage
+## Publication state
 
 The canonical public repository is
 [`KokunoYumeto/lean-mathematical-commons`](https://github.com/KokunoYumeto/lean-mathematical-commons).
 The public GitHub API reports it as public, unarchived, and Apache-2.0.
-
-The original small deposit,
-[Zenodo record 21129946](https://doi.org/10.5281/zenodo.21129946), and the
-current [Noether pilot 0.2.6 record](https://doi.org/10.5281/zenodo.22162481)
-both belong to concept DOI
-[`10.5281/zenodo.21129945`](https://doi.org/10.5281/zenodo.21129945).
-So the answer to “was the old sidecar DOI co-opted?” is **yes**: its concept
-lineage was continued and turned into the living, substantially larger Lean of
-the Mathematical Commons series. The first 9,834-byte record is retained as
-the seed version; it is not treated as the current mathematical achievement.
 
 ## Repository recommendation
 
@@ -34,13 +24,6 @@ Commons” is an umbrella brand. The safe architecture is:
 3. generate its Lean subtree, theorem map, coverage dashboard, source map,
    build receipts, and release links from the canonical repository;
 4. prohibit independent edits or divergent theorem histories in the mirror;
-5. point both repositories to the existing concept DOI rather than minting a
-   second DOI for identical bytes.
-
-A new concept DOI becomes sensible only if the author repository becomes an
-independently curated scholarly artifact with a genuinely different release
-unit. Duplicating the same releases under two DOI lineages would fragment
-citations and provenance.
 
 The author-facing title should be explicit: **Emmy Noether in Lean 4 —
 source-linked formalizations, Mathlib coverage, and reproducible proofs**.

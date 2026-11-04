@@ -1,34 +1,28 @@
 # Lean of the Mathematical Commons
 
-Public living repository:
-[KokunoYumeto/lean-mathematical-commons](https://github.com/KokunoYumeto/lean-mathematical-commons).
+A Lean 4 library of source-linked formalizations of classical mathematics, starting with Emmy Noether: a
+declaration-level map of what Mathlib already covers in twenty-one of her works, and new, axiom-audited Lean
+declarations for results that Mathlib does not yet contain, each tied to the exact passage of the historical source.
 
-A living Lean 4 library for source-linked formalization of classical mathematics.
-The pilot author is **Emmy Noether**. The work runs on two coordinated tracks:
+## How it was made
 
-1. transcription QA against a controlled German witness; and
-2. Lean formalization, prioritizing results not already present in Mathlib.
+The library, the coverage maps and the build evidence were made by AI (OpenAI Codex). The work runs on two coordinated
+tracks: transcription checks against a controlled German source text, and Lean formalization of results not already in
+Mathlib. Suspected defects in the German source are recorded and routed to the corpus that holds it, never repaired
+here. A formalization is evidence about a mathematical statement, not a certificate of page completeness, typography,
+translation or diplomatic transcription. Lean and Mathlib are pinned to `v4.31.0`; modules are built one at a time under
+a memory watch, and `scripts/verify-release.ps1` checks checksums, receipts, sources, axioms, toolchain, Mathlib pin and
+memory evidence.
 
-Formalization is evidence about mathematical statements, not a certificate of
-page completeness, typography, translation, or diplomatic transcription.
-Suspected German-source defects are routed to the separate canon owner and are
-never silently repaired here.
+## Status
 
-## Current checkpoint
+Emmy Noether pilot, version 0.3.0 (29 August 2026). Twenty-one of Noether's 43 numbered works are under partial theorem
+audit; no paper audit is complete, and many headline theorems remain open. The theorem ledger
+(`metadata/noether-theorems.tsv`) and the coverage snapshot below say exactly what is formalized and what is not.
 
-- Reproduces the downloaded Zenodo sidecars from
-  [record 21129946](https://zenodo.org/records/21129946) under
-  `archive/zenodo/21129946/`, with verified MD5 and SHA-256.
-- Retains a local copy of the exact 9,834-byte sidecar archive in
-  [`artifacts/corpus/`](artifacts/corpus/ClassicalAudit_LeanSidecars_Noether_Steinitz_Weber_Jordan_20260630.zip)
-  with credential-free [download](artifacts/corpus/zenodo-21129946-download-receipt.json)
-  and [lossless-extraction](artifacts/corpus/zenodo-21129946-extraction-receipt.json)
-  receipts. The extraction retains all 14 entries and independently pins every
-  byte count and SHA-256.
-  Its four Lean entries are `NoetherIdealtheorie.lean`, `Steinitz.lean`,
-  `Weber.lean`, and `AffineGroup.lean`; they remain provenance sidecars rather
-  than being silently merged into the controlled P22 development.
-- Pins Lean/Mathlib `v4.31.0`, matching that deposit.
+## What is formalized
+
+- Pins Lean/Mathlib `v4.31.0`.
 - Indexes all 43 numbered Noether work packets, including joint authorship,
   editorial roles, posthumous-source caveats, and open canon QA.
 - Records declaration-level Mathlib coverage for twenty-one Noether works: the 1916
@@ -249,13 +243,13 @@ never silently repaired here.
 The full cross-author landing page is [docs/index.md](docs/index.md), backed by
 the machine-readable [metadata/authors.tsv](metadata/authors.tsv).
 
-| Author | Local corpus | Lean status | Existing public record |
-|---|---|---|---|
-| Emmy Noether | present | active pilot | [Noether corpus DOI](https://doi.org/10.5281/zenodo.20412587) |
-| Ernst Steinitz | present | one deposited Mathlib anchor | [Steinitz corpus DOI](https://doi.org/10.5281/zenodo.20616988) |
-| J. J. Sylvester | present | inventory queued | [Sylvester corpus DOI](https://doi.org/10.5281/zenodo.20520692) |
-| Hellmuth Kneser | present | inventory queued | [Kneser corpus DOI](https://doi.org/10.5281/zenodo.20836971) |
-| Paul Gordan | present | invariant-theory scaffold queued | [Gordan corpus DOI](https://doi.org/10.5281/zenodo.20616260) |
+| Author | Local corpus | Lean status |
+|---|---|---|
+| Emmy Noether | present | active pilot |
+| Ernst Steinitz | present | one deposited Mathlib anchor |
+| J. J. Sylvester | present | inventory queued |
+| Hellmuth Kneser | present | inventory queued |
+| Paul Gordan | present | invariant-theory scaffold queued |
 
 The historical corpus remains centrally indexed in
 [modern-latex-manuscripts](https://github.com/KokunoYumeto/modern-latex-manuscripts).
@@ -390,11 +384,7 @@ externally attributed promoted gap. Since no paper audit is complete, the
 whole-corpus planning estimates are 17–22% available and 6–8% newly completed
 locally. Green support builds are not counted as closure of a historical claim.
 
-Meaningful theorem clusters—not individual edits—are the intended GitHub/Zenodo
-release unit. The living series uses concept DOI
-[10.5281/zenodo.21129945](https://doi.org/10.5281/zenodo.21129945); the current
-Noether-pilot release DOI is
-[10.5281/zenodo.22162481](https://doi.org/10.5281/zenodo.22162481).
+Meaningful theorem clusters, not individual edits, are the intended release unit.
 
 ## Project map
 
@@ -462,7 +452,6 @@ Noether-pilot release DOI is
 - `sources/noether/CANON_DECISION_ED0020_20260825.json`: verified append-only
   canon decisions and inactive-successor custody; it does not rebase existing
   ED0014 theorem provenance or activate ED0020.
-- `archive/zenodo/21129946/`: original deposited ZIP and lossless extraction.
 - `scripts/run-lean-bounded.ps1`: RAM-bounded serial checker.
 - `scripts/run-lake-bounded.ps1`: RAM-bounded dependency-cache command runner;
   it is not a dependency updater.
@@ -470,3 +459,17 @@ Noether-pilot release DOI is
   umbrella builder using a disposable import cache.
 - `scripts/verify-release.ps1`: independent checksum, receipt, source, axiom,
   toolchain, Mathlib-pin, and memory-evidence verifier.
+
+## Sources and credits
+
+- Emmy Noether's works: the German source text used is identified in `sources/noether/CANON_REFERENCE.json`; the
+  public edition is [emmy-noether](https://github.com/KokunoYumeto/emmy-noether). The other historical corpora are
+  indexed in [modern-latex-manuscripts](https://github.com/KokunoYumeto/modern-latex-manuscripts).
+- [Mathlib](https://github.com/leanprover-community/mathlib4) and its contributors (Apache-2.0).
+- The P40 module adapts QICLean's full-matrix inner-automorphism wrapper and TauCeti's real-quaternion conjugacy case
+  with Apache-2.0 attribution; other external Lean files that were read are listed with their commits in
+  `docs/noether/external-lean-discovery-and-publication.md`.
+
+## Licence
+
+Apache License 2.0; see [LICENSE](LICENSE).

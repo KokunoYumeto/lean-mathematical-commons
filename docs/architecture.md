@@ -46,6 +46,6 @@ Coverage classes are:
 - `BLOCKED_SOURCE`: the mathematical statement is not stable enough to formalize;
 - `DEFERRED_INFRASTRUCTURE`: genuine-looking gap requiring substantial foundations.
 
-GitHub and Zenodo are checkpoint outputs. A release is warranted when a coherent
+GitHub releases are checkpoint outputs. A release is warranted when a coherent
 work or theorem cluster is green, its provenance ledger is complete, and its
-claims have been reviewed. Tiny edits do not create deposits.
+claims have been reviewed. Tiny edits do not create releases.

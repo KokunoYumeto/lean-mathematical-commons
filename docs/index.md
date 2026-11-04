@@ -23,15 +23,15 @@ novelty of a theorem.
 
 ## Authors
 
-| Author | State | Next formalization lane | Corpus record |
-|---|---|---|---|
-| Emmy Noether | active pilot | extend P22's completed cutoff-one equation-(33) witness through the later Smith stages, normalize the historical `E^(i)`, and prove the parallel `R^(i)` product/resultant half of equation (34); identify the freely adjoined `ζ` tail with the historical unbounded module; determinant norm/resultant identification and choice independence; Noetherian primary decomposition; remaining P25 function-field refinements; integral Plücker/Fischer layers | [DOI 10.5281/zenodo.20412587](https://doi.org/10.5281/zenodo.20412587) |
-| Ernst Steinitz | deposited anchor only | field-theory paper inventory and algebraic-closure coverage | [DOI 10.5281/zenodo.20616988](https://doi.org/10.5281/zenodo.20616988) |
-| J. J. Sylvester | queued | invariant/matrix/combinatorial paper inventory | [DOI 10.5281/zenodo.20520692](https://doi.org/10.5281/zenodo.20520692) |
-| Hellmuth Kneser | queued | quadratic-form/topology/geometry paper inventory | [DOI 10.5281/zenodo.20836971](https://doi.org/10.5281/zenodo.20836971) |
-| Paul Gordan | scaffold queued | use controlled TeX to support the invariant-theory dependency chain | [DOI 10.5281/zenodo.20616260](https://doi.org/10.5281/zenodo.20616260) |
-| Heinrich Weber | deposited anchor only | acquire and audit a controlled paper corpus before promoting the cubic sidecar beyond an index entry | [DOI 10.5281/zenodo.21129946](https://doi.org/10.5281/zenodo.21129946) |
-| Camille Jordan | deposited anchor only | acquire and audit a controlled paper corpus before promoting the affine-group sidecar beyond an index entry | [DOI 10.5281/zenodo.21129946](https://doi.org/10.5281/zenodo.21129946) |
+| Author | State | Next formalization lane |
+|---|---|---|
+| Emmy Noether | active pilot | extend P22's completed cutoff-one equation-(33) witness through the later Smith stages, normalize the historical `E^(i)`, and prove the parallel `R^(i)` product/resultant half of equation (34); identify the freely adjoined `ζ` tail with the historical unbounded module; determinant norm/resultant identification and choice independence; Noetherian primary decomposition; remaining P25 function-field refinements; integral Plücker/Fischer layers |
+| Ernst Steinitz | deposited anchor only | field-theory paper inventory and algebraic-closure coverage |
+| J. J. Sylvester | queued | invariant/matrix/combinatorial paper inventory |
+| Hellmuth Kneser | queued | quadratic-form/topology/geometry paper inventory |
+| Paul Gordan | scaffold queued | use controlled TeX to support the invariant-theory dependency chain |
+| Heinrich Weber | deposited anchor only | acquire and audit a controlled paper corpus before promoting the cubic sidecar beyond an index entry |
+| Camille Jordan | deposited anchor only | acquire and audit a controlled paper corpus before promoting the affine-group sidecar beyond an index entry |
 
 Historical source editions remain centrally discoverable through
 [modern-latex-manuscripts](https://github.com/KokunoYumeto/modern-latex-manuscripts).
@@ -46,7 +46,7 @@ evidence, and formalization-specific QA only.
 - [External Lean discovery and publication front door](noether/external-lean-discovery-and-publication.md):
   content-level audit of four initial and three follow-up commit-pinned
   Internet Lean files, the two attributed P40 adaptations, the independently
-  written P11 absorption, the existing Zenodo concept lineage, a proposed
+  written P11 absorption, a proposed
   author-facing repository, and the priority ranking for the remaining work.
 - [Machine-readable coverage snapshot](../artifacts/coordination/noether-coverage-snapshot-20260829.json):
   21 of 43 works partially audited over 7,694 controlled-source lines; 154 of
