@@ -7,8 +7,8 @@ date-released: 2026-08-29
 repository-code: "https://github.com/KokunoYumeto/lean-mathematical-commons"
 url: "https://github.com/KokunoYumeto/lean-mathematical-commons"
 authors:
-  - name: "Lean of the Mathematical Commons contributors"
-license: Apache-2.0
+  - name: "OpenAI Codex (reasoning effort ultra)"
+license: CC0-1.0
 keywords:
   - Lean 4
   - Mathlib

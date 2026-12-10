@@ -6,7 +6,7 @@ declarations for results that Mathlib does not yet contain, each tied to the exa
 
 ## How it was made
 
-The library, the coverage maps and the build evidence were made by AI (OpenAI Codex). The work runs on two coordinated
+The library, the coverage maps and the build evidence were made by AI (OpenAI Codex at reasoning effort ultra). The work runs on two coordinated
 tracks: transcription checks against a controlled German source text, and Lean formalization of results not already in
 Mathlib. Suspected defects in the German source are recorded and routed to the corpus that holds it, never repaired
 here. A formalization is evidence about a mathematical statement, not a certificate of page completeness, typography,
@@ -472,4 +472,6 @@ Meaningful theorem clusters, not individual edits, are the intended release unit
 
 ## Licence
 
-Apache License 2.0; see [LICENSE](LICENSE).
+The library, the coverage maps and the build evidence were produced by AI and are dedicated to the public domain under
+CC0 1.0 ([LICENSE](LICENSE)). The P40 module adapted from QICLean and TauCeti keeps the Apache License 2.0
+([LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt)); Mathlib keeps its own licence.

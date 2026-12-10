@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- The library, the coverage maps and the build evidence, produced by AI, are dedicated to the public
+  domain under CC0 1.0 (`LICENSE`); the P40 module adapted from QICLean and TauCeti keeps the Apache License
+  2.0 (`LICENSES/Apache-2.0.txt`).
 - Updated the conservative machine-readable Noether coverage snapshot. Twenty-
   one of 43 works have partial theorem audits covering 7,694 of 20,437
   controlled-source lines; 154 of 343 inventoried claim units are completed or
